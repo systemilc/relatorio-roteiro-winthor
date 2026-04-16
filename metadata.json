@@ -1,0 +1,5 @@
+{
+  "name": "WinThor Sales Summary",
+  "description": "Aplicação para processamento e resumo de vendas baseada em planilhas do ERP WinThor, com filtros de período e exportação de dados tratados.",
+  "requestFramePermissions": []
+}
